@@ -5,8 +5,7 @@
 <h3>Layer-Interleaved Mamba&ndash;Bidirectional Encoder for RNA<br>
 <sub>A Hybrid RNA Foundation Model for Predicting and Understanding RNA Structure and Function</sub></h3>
 
-<!-- TODO: add the bioRxiv DOI once the preprint is live -->
-[![Paper](https://img.shields.io/badge/bioRxiv-preprint-b31b1b?style=flat-square)](#)
+[![Paper](https://img.shields.io/badge/bioRxiv-2026.10.28.762670-b31b1b?style=flat-square)](https://www.biorxiv.org/content/10.64898/2026.10.28.762670v1)
 [![Models](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Ziyao1010%2FLIMBER-ffce1c?style=flat-square)](https://huggingface.co/Ziyao1010/LIMBER)
 [![Python](https://img.shields.io/badge/python-3.10%2B-3776ab?style=flat-square)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.x-ee4c2c?style=flat-square)](https://pytorch.org/)
@@ -17,7 +16,7 @@
 
 <img src="assets/fig1_overview.png" alt="Overview of the LIMBER architecture, the task-agnostic evaluation framework and the downstream applications" width="100%">
 
-[**Paper**](#) · [**Models**](https://huggingface.co/Ziyao1010/LIMBER) · [**Quick start**](#quick-start) · [**Results**](#results) · [**Zero-shot framework**](#what-pretraining-alone-produces) · [**Scaling**](#scaling-behaviour) · [**Reproduce**](#reproducing-the-paper)
+[**Paper**](https://www.biorxiv.org/content/10.64898/2026.10.28.762670v1) · [**Models**](https://huggingface.co/Ziyao1010/LIMBER) · [**Quick start**](#quick-start) · [**Results**](#results) · [**Zero-shot framework**](#what-pretraining-alone-produces) · [**Scaling**](#scaling-behaviour) · [**Reproduce**](#reproducing-the-paper)
 
 </div>
 
@@ -418,7 +417,8 @@ Hub.
              Wang, Hongli and Porter, Adam and Li, Ang},
   journal = {bioRxiv},
   year    = {2026},
-  doi     = {}
+  doi     = {10.64898/2026.10.28.762670},
+  url     = {https://www.biorxiv.org/content/10.64898/2026.10.28.762670v1},
 }
 ```
 

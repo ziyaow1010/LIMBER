@@ -19,8 +19,7 @@ tags:
 
 <img src="https://raw.githubusercontent.com/ziyaow1010/LIMBER/main/assets/fig1_overview.png" alt="Overview of the LIMBER architecture, the task-agnostic evaluation framework and the downstream applications" width="100%">
 
-<!-- TODO: add the bioRxiv DOI once the preprint is live -->
-[**Paper**](#) · [**Code**](https://github.com/ziyaow1010/LIMBER) · [**Quick start**](#quick-start)
+[**Paper**](https://www.biorxiv.org/content/10.64898/2026.10.28.762670v1) · [**Code**](https://github.com/ziyaow1010/LIMBER) · [**Quick start**](#quick-start)
 
 **Ziyao Wang**<sup>†</sup> · **Yunrui Qiu**<sup>†*</sup> · Yexiao He · Isabel Thompson · Hongli Wang · Adam Porter · **Ang Li**<sup>*</sup>
 
@@ -247,6 +246,7 @@ compete for shared capacity.
              Wang, Hongli and Porter, Adam and Li, Ang},
   journal = {bioRxiv},
   year    = {2026},
-  doi     = {}
+  doi     = {10.64898/2026.10.28.762670},
+  url     = {https://www.biorxiv.org/content/10.64898/2026.10.28.762670v1},
 }
 ```
