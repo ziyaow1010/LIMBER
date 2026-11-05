@@ -11,7 +11,7 @@ Usage:
     python scripts/load_hybrid650.py --model_dir <local_dir>  # use a local dir
     python scripts/load_hybrid650.py --seq ACGUACGUACGU
 
-Requires: torch, transformers==4.46.3, mamba-ssm (see HANDOFF.md §5),
+Requires: torch, transformers==4.46.3, mamba-ssm (see README "Quick start"),
 huggingface_hub. The single-nucleotide vocab: PAD0 UNK1 CLS2 SEP3 MASK4 A5 U6 C7 G8 N9.
 """
 from __future__ import annotations

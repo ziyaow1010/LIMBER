@@ -23,5 +23,5 @@ dependencies:
 # --- Optional: Transformer+Mamba hybrid backbone (separate manual step) ---
 # Do NOT add mamba-ssm/causal-conv1d here: their PyPI dependency resolution
 # upgrades torch (to a cu13 build) and breaks the env. Install the PREBUILT
-# wheels matching torch2.5/cu12/cp311 with --no-deps instead — see README
-# section "Transformer+Mamba hybrid backbone".
+# wheels matching torch2.5/cu12/cp311 with --no-deps instead — see the
+# "Quick start" section of the README.
