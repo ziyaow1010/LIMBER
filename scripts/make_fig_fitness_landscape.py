@@ -7,6 +7,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap
+from _paths import REPO
 
 np.random.seed(7)
 
@@ -116,8 +117,8 @@ for spine in cax.spines.values():
 cax.text(0, -1.5, "low", transform=cax.transAxes, ha="left", va="top", fontsize=9, color="#555555")
 cax.text(1, -1.5, "high", transform=cax.transAxes, ha="right", va="top", fontsize=9, color="#555555")
 
-fig.savefig("$LIMBER_REPO/outputs/fig_fitness_landscape.png",
+fig.savefig(str(REPO / "outputs/fig_fitness_landscape.png"),
             dpi=300, bbox_inches="tight", facecolor="white")
-fig.savefig("$LIMBER_REPO/outputs/fig_fitness_landscape.pdf",
+fig.savefig(str(REPO / "outputs/fig_fitness_landscape.pdf"),
             dpi=300, bbox_inches="tight", facecolor="white")
 print("saved fig_fitness_landscape.png/.pdf")

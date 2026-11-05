@@ -2,9 +2,10 @@
 import json, glob, os, csv
 import numpy as np
 from scipy.stats import wilcoxon
+from _paths import PROJ, REPO
 
-S = "$LIMBER_PROJ/outputs/ss_bench/"
-O = "$LIMBER_REPO/_ssbench_out/"
+S = str(PROJ / "outputs/ss_bench") + "/"
+O = str(REPO / "_ssbench_out") + "/"
 os.makedirs(O, exist_ok=True)
 NAME = {"hybrid_100m": "LIMBER-nano (100M)", "hybrid_300m": "LIMBER-meso (300M)",
         "hybrid_650m": "LIMBER-macro (650M)", "rinalmo_giga": "RiNALMo-giga",

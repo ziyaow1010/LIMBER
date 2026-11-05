@@ -1,5 +1,6 @@
 import sys, time, torch
-sys.path.insert(0, "$LIMBER_REPO")
+from _paths import REPO
+sys.path.insert(0, str(REPO))
 from models.hybrid_mamba_bert import HybridMambaConfig, HybridMambaForMaskedLM
 
 DEVICE="cuda:0"; CTX=1022; VOCAB_SIZE=10

@@ -21,8 +21,9 @@ import numpy as np
 import torch
 import torch.nn as nn
 from sklearn.metrics import roc_auc_score, average_precision_score
+from _paths import REPO
 
-ROOT = Path("$LIMBER_REPO/data/robin")
+ROOT = REPO / "data/robin"
 SEED = 0
 rng = np.random.default_rng(SEED)
 torch.manual_seed(SEED)

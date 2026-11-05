@@ -19,7 +19,8 @@ import torch.nn as nn
 from sklearn.metrics import roc_auc_score, average_precision_score
 
 import argparse
-ROOT = Path("$LIMBER_REPO/data/robin")
+from _paths import REPO
+ROOT = REPO / "data/robin"
 _ap = argparse.ArgumentParser()
 _ap.add_argument("--rna_emb", default=str(ROOT / "rna_target_embeddings.npy"))
 _ap.add_argument("--out", default=str(ROOT / "multiseed_results.json"))

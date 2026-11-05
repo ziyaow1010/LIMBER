@@ -7,8 +7,9 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+from _paths import REPO
 
-OUT = "$LIMBER_REPO/outputs"
+OUT = str(REPO / "outputs")
 df = pd.read_csv(f"{OUT}/fig4_modelsize_normaupr.csv")
 
 x = df["n_params"].to_numpy()

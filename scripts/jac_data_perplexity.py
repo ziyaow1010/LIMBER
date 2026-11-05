@@ -26,6 +26,7 @@ from pathlib import Path
 import pandas as pd
 import torch
 import torch.nn.functional as F
+from _paths import PROJ
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(PROJECT_ROOT))
@@ -39,14 +40,14 @@ MLM_P = 0.15
 
 OUR_CKPT_DIRS = {
     "fm_hybrid_10m":  str(PROJECT_ROOT / "outputs/hybrid_10m/epoch_checkpoints/epoch6"),
-    "fm_hybrid_50m":  "$LIMBER_PROJ/checkpoints/fm_hybrid_50m/epoch_checkpoints/epoch6",
-    "fm_hybrid_100m": "$LIMBER_PROJ/checkpoints/fm_hybrid_100m/epoch_checkpoints/epoch6",
-    "fm_hybrid_300m": "$LIMBER_PROJ/checkpoints/fm_hybrid_300m/epoch_checkpoints/epoch6",
-    "fm_hybrid_650m": "$LIMBER_PROJ/checkpoints/fm_hybrid_650m/epoch_checkpoints/epoch6",
+    "fm_hybrid_50m":  str(PROJ / "checkpoints/fm_hybrid_50m/epoch_checkpoints/epoch6"),
+    "fm_hybrid_100m": str(PROJ / "checkpoints/fm_hybrid_100m/epoch_checkpoints/epoch6"),
+    "fm_hybrid_300m": str(PROJ / "checkpoints/fm_hybrid_300m/epoch_checkpoints/epoch6"),
+    "fm_hybrid_650m": str(PROJ / "checkpoints/fm_hybrid_650m/epoch_checkpoints/epoch6"),
     # epoch12 (final) checkpoints, for the ep6-vs-ep12 comparison
-    "fm_hybrid_100m_ep12": "$LIMBER_PROJ/checkpoints/fm_hybrid_100m/epoch_checkpoints/epoch12",
-    "fm_hybrid_300m_ep12": "$LIMBER_PROJ/checkpoints/fm_hybrid_300m/epoch_checkpoints/epoch12",
-    "fm_hybrid_650m_ep12": "$LIMBER_PROJ/checkpoints/fm_hybrid_650m/epoch_checkpoints/epoch12",
+    "fm_hybrid_100m_ep12": str(PROJ / "checkpoints/fm_hybrid_100m/epoch_checkpoints/epoch12"),
+    "fm_hybrid_300m_ep12": str(PROJ / "checkpoints/fm_hybrid_300m/epoch_checkpoints/epoch12"),
+    "fm_hybrid_650m_ep12": str(PROJ / "checkpoints/fm_hybrid_650m/epoch_checkpoints/epoch12"),
     # 100M training-data-fraction ablation, all at epoch6 (the shared,
     # synchronized checkpoint across all four -- see baseline_ppl_epoch6_unified.csv)
     "hybrid_100m_20pct": str(PROJECT_ROOT / "outputs/hybrid_100m_20pct/epoch_checkpoints/epoch6"),
@@ -55,10 +56,10 @@ OUR_CKPT_DIRS = {
     "hybrid_100m_80pct": str(PROJECT_ROOT / "outputs/hybrid_100m_80pct/epoch_checkpoints/epoch6"),
 }
 EXT_CKPT_DIRS = {
-    "rinalmo_giga":  "$LIMBER_PROJ/checkpoints/rinalmo_giga",
-    "aido_rna_650m": "$LIMBER_PROJ/checkpoints/aido_rna_650m",
-    "rnafm_100m":    "$LIMBER_PROJ/checkpoints/rnafm_100m",
-    "structrfm_86m": "$LIMBER_PROJ/checkpoints/structrfm_86m",
+    "rinalmo_giga":  str(PROJ / "checkpoints/rinalmo_giga"),
+    "aido_rna_650m": str(PROJ / "checkpoints/aido_rna_650m"),
+    "rnafm_100m":    str(PROJ / "checkpoints/rnafm_100m"),
+    "structrfm_86m": str(PROJ / "checkpoints/structrfm_86m"),
 }
 ALL_MODEL_TYPES = list(OUR_CKPT_DIRS) + list(EXT_CKPT_DIRS)
 MODEL_NAMES = {

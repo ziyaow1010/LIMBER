@@ -15,8 +15,9 @@ import torch
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(PROJECT_ROOT / "scripts"))
 import contact_common as cc  # noqa: E402
+from _paths import PROJ
 
-CKPT = "$LIMBER_PROJ/checkpoints/fm_hybrid_650m/epoch_checkpoints/epoch12"
+CKPT = str(PROJ / "checkpoints/fm_hybrid_650m/epoch_checkpoints/epoch12")
 VOCAB_DIR = str(PROJECT_ROOT / "tokenizers" / "single")
 DATA = PROJECT_ROOT / "data" / "contact_eval" / "archiveII.jsonl"
 OUT_EMB = PROJECT_ROOT / "outputs" / "family_embeddings_cls_full.npy"

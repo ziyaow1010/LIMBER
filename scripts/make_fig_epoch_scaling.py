@@ -9,8 +9,9 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+from _paths import REPO
 
-OUT = "$LIMBER_REPO/outputs"
+OUT = str(REPO / "outputs")
 df = pd.read_csv(f"{OUT}/fig4_epoch_scaling_ppl.csv")
 
 x = df["epoch"].to_numpy()

@@ -2,7 +2,8 @@
 import glob, json, re
 from collections import defaultdict
 import numpy as np
-R = "$LIMBER_REPO/data/robin/loto_multi"
+from _paths import REPO
+R = str(REPO / "data/robin/loto_multi")
 by = defaultdict(list)
 for f in sorted(glob.glob(f"{R}/*_seed*.json")):
     name = re.match(r".*/(.+)_seed\d+\.json", f).group(1)

@@ -38,12 +38,13 @@ sys.path.insert(0, str(PROJECT_ROOT / "scripts"))
 
 from models.hybrid_mamba_bert import HybridMambaConfig, HybridMambaForMaskedLM
 import ss_perseq_external as ext  # reuse baseline loaders + CKPT_DIRS/MODEL_NAMES
+from _paths import PROJ
 
 # ── Our own LIMBER checkpoints ──────────────────────────────────────────────
 OUR_CKPT_DIRS = {
-    "fm_hybrid_100m": "$LIMBER_PROJ/checkpoints/fm_hybrid_100m/epoch_checkpoints/epoch12",
-    "fm_hybrid_300m": "$LIMBER_PROJ/checkpoints/fm_hybrid_300m/epoch_checkpoints/epoch12",
-    "fm_hybrid_650m": "$LIMBER_PROJ/checkpoints/fm_hybrid_650m/epoch_checkpoints/epoch12",
+    "fm_hybrid_100m": str(PROJ / "checkpoints/fm_hybrid_100m/epoch_checkpoints/epoch12"),
+    "fm_hybrid_300m": str(PROJ / "checkpoints/fm_hybrid_300m/epoch_checkpoints/epoch12"),
+    "fm_hybrid_650m": str(PROJ / "checkpoints/fm_hybrid_650m/epoch_checkpoints/epoch12"),
 }
 OUR_MODEL_NAMES = {
     "fm_hybrid_100m": "LIMBER-100M",
@@ -388,8 +389,8 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--model_type", required=True, choices=ALL_MODEL_TYPES)
     p.add_argument("--task", required=True, choices=["ires", "mrl"])
-    p.add_argument("--ires_root", default="$LIMBER_PROJ/data/ires")
-    p.add_argument("--mrl_csv", default="$LIMBER_PROJ/data/mrl/varlen_mpra.csv")
+    p.add_argument("--ires_root", default=str(PROJ / "data/ires"))
+    p.add_argument("--mrl_csv", default=str(PROJ / "data/mrl/varlen_mpra.csv"))
     p.add_argument("--out_dir", required=True)
     p.add_argument("--batch_size", type=int, default=32)
     p.add_argument("--epochs1", type=int, default=8)

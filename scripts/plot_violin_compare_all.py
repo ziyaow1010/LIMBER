@@ -5,6 +5,7 @@ import matplotlib.patches as mpatches
 from scipy.stats import gaussian_kde
 from pathlib import Path
 import statistics
+from _paths import REPO
 
 matplotlib.rcParams.update({
     'pdf.fonttype': 42, 'ps.fonttype': 42,
@@ -16,7 +17,7 @@ matplotlib.rcParams.update({
     'xtick.major.size': 0,
 })
 
-BASE = Path('$LIMBER_REPO/outputs')
+BASE = REPO / "outputs"
 ALL_FAMS = ['5s','16s','23s','grp1','srp','telomerase','RNaseP','tmRNA','tRNA']
 LBLS = {'telomerase':'Telomerase','grp1':'Group I','srp':'SRP RNA','16s':'16S rRNA',
         'RNaseP':'RNase P','tmRNA':'tmRNA','23s':'23S rRNA','5s':'5S rRNA','tRNA':'tRNA'}

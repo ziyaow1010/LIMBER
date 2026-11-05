@@ -19,8 +19,9 @@ import torch
 import torch.nn.functional as F
 from rna_stream_dataset import MLMCollator, encode
 from hybrid_mamba_bert import HybridMambaConfig, HybridMambaForMaskedLM
+from _paths import PROJ
 
-VAL_PATH = "$LIMBER_PROJ/data/rnacentral/epoch_seqs_full/val.txt"
+VAL_PATH = str(PROJ / "data/rnacentral/epoch_seqs_full/val.txt")
 MAX_LEN  = 1022
 SEED     = 42
 

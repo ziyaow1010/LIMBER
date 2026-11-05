@@ -27,16 +27,17 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(PROJECT_ROOT / "scripts"))
 from rinalmo_ss_lib import (SecStructPredictionHead, load_ss_dir, parse_ct,  # noqa: E402
                             prob_mat_to_sec_struct, ss_f1, ss_precision, ss_recall)
+from _paths import PROJ  # noqa: E402
 
 THRESHOLDS = [i / 100 for i in range(1, 30)]
 LR_DECAY_STEPS = 7000
 
 # Checkpoint locations
 CKPT_DIRS = {
-    "rinalmo_giga":   "$LIMBER_PROJ/checkpoints/rinalmo_giga",
-    "aido_rna_650m":  "$LIMBER_PROJ/checkpoints/aido_rna_650m",
-    "rnafm_100m":     "$LIMBER_PROJ/checkpoints/rnafm_100m",
-    "structrfm_86m":  "$LIMBER_PROJ/checkpoints/structrfm_86m",
+    "rinalmo_giga":   str(PROJ / "checkpoints/rinalmo_giga"),
+    "aido_rna_650m":  str(PROJ / "checkpoints/aido_rna_650m"),
+    "rnafm_100m":     str(PROJ / "checkpoints/rnafm_100m"),
+    "structrfm_86m":  str(PROJ / "checkpoints/structrfm_86m"),
 }
 
 MODEL_NAMES = {

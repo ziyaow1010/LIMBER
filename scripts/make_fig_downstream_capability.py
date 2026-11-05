@@ -10,8 +10,9 @@ import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.patches import FancyBboxPatch
 from sklearn.metrics import roc_curve, auc
+from _paths import REPO
 
-OUT = "$LIMBER_REPO/outputs"
+OUT = str(REPO / "outputs")
 RED = "#E63946"
 NAVY = "#1D3557"
 

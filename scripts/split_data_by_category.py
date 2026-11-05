@@ -20,10 +20,11 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from rna_stream_dataset import normalize  # same normalisation as the full corpus
+from _paths import PROJ
 
-FASTA   = Path("$LIMBER_PROJ/data/rnacentral/rnacentral_active.fasta")
-VAL_TXT = Path("$LIMBER_PROJ/data/rnacentral/epoch_seqs_full/val.txt")
-DATA_DIR = Path("$LIMBER_PROJ/data/rnacentral")
+FASTA   = PROJ / "data/rnacentral/rnacentral_active.fasta"
+VAL_TXT = PROJ / "data/rnacentral/epoch_seqs_full/val.txt"
+DATA_DIR = PROJ / "data/rnacentral"
 
 FRACS   = [0.2, 0.4, 0.6, 0.8]
 NAMES   = ["20pct", "40pct", "60pct", "80pct"]

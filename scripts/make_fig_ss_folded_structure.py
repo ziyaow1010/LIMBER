@@ -9,8 +9,9 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import RNA
+from _paths import REPO
 
-OUT = "$LIMBER_REPO/outputs"
+OUT = str(REPO / "outputs")
 rec = json.load(open(f"{OUT}/example_trna_pairs.json"))
 dbn = rec["dbn"]
 true_pairs = [tuple(p) for p in rec["true_pairs"]]

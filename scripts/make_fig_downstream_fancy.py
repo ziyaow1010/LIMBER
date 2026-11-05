@@ -9,8 +9,9 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Circle
+from _paths import REPO
 
-OUT = "$LIMBER_REPO/outputs"
+OUT = str(REPO / "outputs")
 
 COLORS = {
     "LIMBER-650M":   "#E63946",

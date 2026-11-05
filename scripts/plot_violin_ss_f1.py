@@ -5,6 +5,7 @@ from matplotlib.lines import Line2D
 from matplotlib.legend_handler import HandlerTuple
 from scipy.stats import gaussian_kde
 from pathlib import Path
+from _paths import REPO
 
 matplotlib.rcParams.update({
     'pdf.fonttype': 42, 'ps.fonttype': 42,
@@ -17,7 +18,7 @@ matplotlib.rcParams.update({
 })
 
 CLR_L = '#2171B5'; CLR_W = '#C0392B'
-BASE   = Path('$LIMBER_REPO/outputs/fm_hybrid_650m/ss_eval_perseq')
+BASE   = REPO / "outputs/fm_hybrid_650m/ss_eval_perseq"
 LFO_DIR = BASE / 'epoch12_lfo'
 WTH_DIR = BASE / 'epoch12_within'
 

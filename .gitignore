@@ -61,3 +61,8 @@ new_inf/__pycache__/
 rna3d/
 _stage_ssbench/
 _ssbench_out/
+
+# Cluster job scripts: Slurm submission wrappers specific to our site.
+# The Python entry points they call are tracked; see README "Repository layout".
+scripts/*.sh
+scripts/*.sbatch

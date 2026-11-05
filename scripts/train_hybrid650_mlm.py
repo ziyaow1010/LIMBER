@@ -32,6 +32,7 @@ from models.hybrid_mamba_bert import HybridMambaConfig, HybridMambaForMaskedLM  
 from rna_stream_dataset import (MLMCollator, RNAStreamDataset,  # noqa: E402
                                 build_shm_cache_per_epoch, encode,
                                 epoch_cache_is_fresh)
+from _paths import PROJ  # noqa: E402
 
 
 def build_val(val_path, max_len, n_max, seed):
@@ -57,7 +58,7 @@ def build_val(val_path, max_len, n_max, seed):
 
 def parse_args():
     p = argparse.ArgumentParser()
-    p.add_argument("--epoch_dir", default="$LIMBER_PROJ/data/rnacentral/epoch_seqs",
+    p.add_argument("--epoch_dir", default=str(PROJ / "data/rnacentral/epoch_seqs"),
                    help="dir with epoch{1..N}.txt + val.txt + meta.json from sample_cluster_epochs.py")
     p.add_argument("--shm_dir", default="/dev/shm")
     p.add_argument("--vocab_dir", default="tokenizers/single")

@@ -17,10 +17,11 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(PROJECT_ROOT / "scripts"))
 import downstream_finetune as dft  # noqa: E402
 import ss_perseq_external as ext  # noqa: E402
+from _paths import PROJ
 
 SEQ_TABLE = PROJECT_ROOT / "data/robin/SMM_Sequence_Table_hit_rates.csv"
 OUT = PROJECT_ROOT / "data/robin/emb"
-CK = "$LIMBER_PROJ/checkpoints"
+CK = str(PROJ / "checkpoints")
 dft.OUR_CKPT_DIRS["fm_pure_transformer_650m"] = f"{CK}/fm_pure_transformer_650m"
 dft.OUR_CKPT_DIRS["fm_pure_mamba_650m"] = f"{CK}/fm_pure_mamba_650m"
 ALL = ["fm_hybrid_650m", "fm_pure_transformer_650m", "rinalmo_giga", "aido_rna_650m",

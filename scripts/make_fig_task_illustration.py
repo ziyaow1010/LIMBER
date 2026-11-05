@@ -11,12 +11,13 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.patches import Rectangle, Circle, FancyArrow, FancyBboxPatch
+from _paths import REPO
 
 NT_COLOR = {"A": "#2ECC71", "U": "#E74C3C", "G": "#F1C40F", "C": "#3498DB"}
 RIBO = "#6C5CE7"
 INK = "#111111"
 
-OUT = "$LIMBER_REPO/outputs"
+OUT = str(REPO / "outputs")
 
 # ------------------------------------------------------------------ data
 ires_pos = "GUGGCUGAGACUCAACUGUCACCCCCUCCUCUGGCUCCAUCCCUUCCGUCCCCUUUUGCCUCUUUCUCUUUUUGGUCGGGGACAGGACUGUGUCUUCUAGAGGCUCAGUGUUAAUCUGUU"

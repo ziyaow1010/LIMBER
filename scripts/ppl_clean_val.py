@@ -13,6 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from layer_importance import VAL_PATH, MAX_LEN, SEED, build_val_batches, run_batches  # noqa
 from models.hybrid_mamba_bert import HybridMambaConfig, HybridMambaForMaskedLM  # noqa
+from _paths import PROJ
 
 CFG_KEYS = ("vocab_size", "hidden_size", "num_attention_heads", "intermediate_size",
             "max_position_embeddings", "type_vocab_size", "hidden_dropout_prob",
@@ -27,7 +28,7 @@ def main():
     ap.add_argument("--tag", required=True)
     ap.add_argument("--n_val", type=int, default=4096)
     ap.add_argument("--batch", type=int, default=8)
-    ap.add_argument("--out", default="$LIMBER_PROJ/outputs/val_leak")
+    ap.add_argument("--out", default=str(PROJ / "outputs/val_leak"))
     a = ap.parse_args()
 
     # the exact 4096 sequences the reported perplexity is computed on

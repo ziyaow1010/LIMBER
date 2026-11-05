@@ -6,6 +6,7 @@ import matplotlib
 import matplotlib.pyplot as plt
 import numpy as np
 from pathlib import Path
+from _paths import REPO
 
 matplotlib.rcParams.update({
     'pdf.fonttype': 42, 'ps.fonttype': 42,
@@ -17,8 +18,8 @@ matplotlib.rcParams.update({
     'xtick.major.size': 0,
 })
 
-BASE = Path('$LIMBER_REPO/outputs/downstream_ft')
-OUT  = Path('$LIMBER_REPO/outputs')
+BASE = REPO / "outputs/downstream_ft"
+OUT  = REPO / "outputs"
 
 MODELS = [
     ('LIMBER-100M',   '#1565C0', 'fm_hybrid_100m', True),

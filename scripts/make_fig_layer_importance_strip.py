@@ -11,8 +11,9 @@ import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.colors import LinearSegmentedColormap
 from matplotlib.patches import FancyBboxPatch
+from _paths import REPO
 
-OUT = "$LIMBER_REPO/outputs"
+OUT = str(REPO / "outputs")
 PATTERN = "TTMTTMTTMTTMTTMTTMTTMTTMTTMTTMTTM"
 
 base = json.load(open(f"{OUT}/jacobian_eval/hybrid_650m_ep6/baseline_summary.json"))

@@ -9,8 +9,9 @@ import matplotlib.pyplot as plt
 import numpy as np
 from sklearn.discriminant_analysis import LinearDiscriminantAnalysis
 from sklearn.preprocessing import StandardScaler
+from _paths import REPO
 
-OUT = "$LIMBER_REPO/outputs"
+OUT = str(REPO / "outputs")
 
 X = np.load(f"{OUT}/family_embeddings_cls_full.npy")
 labels = np.array(json.load(open(f"{OUT}/family_embeddings_cls_full_labels.json")))

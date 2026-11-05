@@ -8,10 +8,11 @@ import numpy as np
 from rdkit import Chem
 from rdkit import RDLogger
 from unimol_tools import UniMolRepr
+from _paths import REPO
 
 RDLogger.DisableLog("rdApp.*")
 
-ROOT = Path("$LIMBER_REPO/data/robin")
+ROOT = REPO / "data/robin"
 HITS_CSV = ROOT / "SMM_Target_Hits.csv"
 OUT_EMB = ROOT / "mol_embeddings.npy"
 OUT_NAMES = ROOT / "mol_names.json"

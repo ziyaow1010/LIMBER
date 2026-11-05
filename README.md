@@ -341,7 +341,6 @@ sequence length of 1,022 nt.
 
 ```bash
 python scripts/train_hybrid650_mlm.py --help      # one entry point for all three architectures
-bash   scripts/run_hybrid650.sh                   # Slurm wrapper
 ```
 
 - **Corpus.** RNAcentral, exact-sequence deduplicated to **40,498,819** sequences plus a fixed
@@ -365,7 +364,7 @@ with masks drawn from a fixed seed, so every model is scored at identical positi
 
 | Task | Data | Entry point |
 |---|---|---|
-| Secondary structure, intra-family | SPOT-RNA bpRNA splits TR0/VL0/TS0; Rivas TrainSetA → TestSetA / TestSetB | `scripts/ss_bench.sbatch` |
+| Secondary structure, intra-family | SPOT-RNA bpRNA splits TR0/VL0/TS0; Rivas TrainSetA → TestSetA / TestSetB | `scripts/rinalmo_ss_finetune.py`, `scripts/ss_perseq_external.py` |
 | Secondary structure, inter-family | ArchiveII leave-one-family-out, 9 families | `scripts/rinalmo_ss_finetune.py`, `scripts/ss_perseq_external.py` |
 | ncRNA classification | nRC, 13 classes | `scripts/nrc_finetune.py` |
 | IRES identification | DeepIRES benchmark | `scripts/downstream_finetune.py --task ires` |
@@ -406,6 +405,16 @@ data/                small metadata only
 Checkpoints, run outputs and benchmark corpora are not tracked here — they live on the Hugging
 Face repo and at the sources above. `scripts/upload_to_hf.py` pushes a finished checkpoint to the
 Hub.
+
+The scripts locate the repository from their own path, so only the external storage needs to be
+declared. Point `LIMBER_PROJ` at the directory holding `data/`, `checkpoints/` and `outputs/`:
+
+```bash
+export LIMBER_PROJ=/path/to/limber-storage
+```
+
+The cluster job scripts used for the paper runs are specific to our Slurm setup and are not
+distributed; every pipeline is reachable through the Python entry points listed above.
 
 ## Citation
 
